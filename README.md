@@ -5,3 +5,4 @@ small python program i build while learning .
 -taxi fare : distance slabs , waiting and night charges , discount.
 -parking fee : slab rates , daily cap , monthly pass , 18% tax .
 -bank menu : balance , deopsit, withdraw with check .
+-wallet : add and spend money with limits
